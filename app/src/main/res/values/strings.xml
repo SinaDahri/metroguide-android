@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مترو گاید</string>
+    <string name="tagline">راهنمای سفر با متروی تهران</string>
+
+    <string name="from_station">مبدأ</string>
+    <string name="to_station">مقصد</string>
+    <string name="choose_station">انتخاب ایستگاه</string>
+    <string name="search_station_hint">جستجوی ایستگاه…</string>
+    <string name="find_route">مسیر را پیدا کن</string>
+    <string name="swap">تعویض مبدأ و مقصد</string>
+    <string name="swap_button">⇅ تعویض مبدأ و مقصد</string>
+    <string name="pick_station_generic">انتخاب ایستگاه…</string>
+    <string name="recent_entry">از %1$s به %2$s</string>
+
+    <string name="start_journey">شروع سفر</string>
+    <string name="confirm_arrival">رسیدم</string>
+    <string name="repeat_instruction">تکرار دستور</string>
+    <string name="pause">توقف</string>
+    <string name="resume">ادامه</string>
+    <string name="restart">شروع دوباره</string>
+    <string name="end_journey">پایان سفر</string>
+    <string name="end_journey_confirm">آیا مطمئنید که می‌خواهید سفر را پایان دهید؟</string>
+
+    <string name="current_step">مرحله فعلی</string>
+    <string name="next_station">ایستگاه بعدی</string>
+    <string name="direction">جهت</string>
+    <string name="toward">به سمت %s</string>
+    <string name="transfer_here">اینجا پیاده شوید و به %s بروید</string>
+    <string name="stations_remaining">%s ایستگاه باقی مانده</string>
+    <string name="total_stations">مجموع ایستگاه‌ها</string>
+
+    <string name="current_station">ایستگاه فعلی: %s</string>
+    <string name="next_station_is">ایستگاه بعدی: %s</string>
+    <string name="journey_active">سفر فعال</string>
+    <string name="journey_completed">🎉 به مقصد رسیدید</string>
+    <string name="journey_paused">سفر متوقف شده است — برای ادامه، «ادامه» را بزنید</string>
+    <string name="journey_unavailable">سفر فعالی وجود ندارد</string>
+    <string name="journey_restored">سفر قبلی بازیابی شد؛ ادامه دهید</string>
+    <string name="manual_note_short">تأیید ایستگاه‌ها دستی است.</string>
+    <string name="manual_note_long">تأیید ایستگاه‌ها دستی است: پس از رسیدن به هر ایستگاه، دکمه‌ی «رسیدم» را بزنید. متروی زیرزمین امکان ردیابی خودکار با GPS ندارد.</string>
+    <string name="voice_unavailable_note">صدای فارسی روی این دستگاه در دسترس نیست؛ گزارش صوتی بی‌صدا نادیده گرفته می‌شود.</string>
+    <string name="loading_network">در حال بارگذاری نقشه‌ی مترو…</string>
+    <string name="error_loading">خطا در بارگذاری داده‌های مترو</string>
+
+    <string name="journey_started">سفر شروع شد</string>
+    <string name="arrived">به مقصد رسیدید</string>
+    <string name="congratulate">تبریک! به مقصد رسیدید.</string>
+    <string name="no_route">مسیری پیدا نشد</string>
+    <string name="unreachable">این ایستگاه‌ها درحال حاضر با یکدیگر ارتباط ندارند</string>
+    <string name="empty_search">ایستگاهی پیدا نشد</string>
+    <string name="same_origin_dest">مبدأ و مقصد نمی‌توانند یکسان باشند</string>
+    <string name="back_to_selection">بازگشت و انتخاب مسیر دیگر</string>
+
+    <string name="line">خط</string>
+    <string name="stations_count">%s ایستگاه</string>
+    <string name="minutes">%s دقیقه</string>
+    <string name="route_details">جزئیات مسیر</string>
+    <string name="interchange">ایستگاه ترکیب</string>
+    <string name="recent_journeys">سفرهای اخیر</string>
+    <string name="route_from_to">از %1$s به %2$s</string>
+    <string name="route_summary_counts">%1$s ایستگاه · %2$s تعویض خط</string>
+    <string name="transfer_banner">⇄ تعویض خط در %1$s: سوار %2$s شوید</string>
+    <string name="transfer_now">اکنون در %1$s هستید؛ به %2$s تغییر دهید</string>
+    <string name="transfer_upcoming">پس از %1$s به %2$s تغییر دهید</string>
+    <string name="choose_other_route">انتخاب مسیر دیگر</string>
+
+    <string name="spoken_arrived_at">ایستگاه %s</string>
+    <string name="spoken_transfer_now">اکنون به %s تغییر دهید</string>
+    <string name="spoken_transfer_ahead">ایستگاه بعدی %s؛ برای تغییر به %s آماده باشید</string>
+    <string name="spoken_next_station">ایستگاه بعدی: %s</string>
+    <string name="spoken_paused">سفر متوقف شد</string>
+    <string name="spoken_resumed">ادامه‌ی سفر</string>
+    <string name="spoken_journey_ended">سفر پایان یافت</string>
+
+    <string name="settings">تنظیمات</string>
+    <string name="voice_announcements">گزارش صوتی</string>
+    <string name="notifications">اعلان‌ها</string>
+    <string name="auto_tracking">ردیابی خودکار</string>
+    <string name="help">راهنما</string>
+    <string name="journey_notifications_channel">وضعیت سفر</string>
+    <string name="notif_journey_started">سفر آغاز شد. ایستگاه‌ها را دستی تأیید کنید.</string>
+
+    <string name="permission_notification_rationale">برای نمایش اعلان‌های سفر، لطفا دسترسی اعلان را تأیید کنید</string>
+    <string name="skip">رد شدن</string>
+    <string name="ok">باشه</string>
+</resources>

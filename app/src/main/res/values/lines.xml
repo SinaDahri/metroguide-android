@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="line_1">خط ۱</string>
+    <string name="line_2">خط ۲</string>
+    <string name="line_3">خط ۳</string>
+    <string name="line_4">خط ۴</string>
+    <string name="line_5">خط ۵</string>
+    <string name="line_6">خط ۶</string>
+    <string name="line_7">خط ۷</string>
+</resources>

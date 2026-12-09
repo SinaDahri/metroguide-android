@@ -1,0 +1,19 @@
+# Gradle / Android build output
+.gradle/
+**/build/
+local.properties
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+
+# Native build output
+.externalNativeBuild/
+.cxx/
+
+# Local captures and temporary files
+captures/
+.freebuff/
+.DS_Store
+Thumbs.db

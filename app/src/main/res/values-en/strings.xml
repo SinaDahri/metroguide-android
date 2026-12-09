@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MetroGuide</string>
+    <string name="tagline">Tehran Metro journey assistant</string>
+
+    <string name="from_station">From</string>
+    <string name="to_station">To</string>
+    <string name="choose_station">Choose station</string>
+    <string name="search_station_hint">Search station…</string>
+    <string name="find_route">Find route</string>
+    <string name="swap">Swap origin and destination</string>
+
+    <string name="start_journey">Start journey</string>
+    <string name="confirm_arrival">Arrived</string>
+    <string name="repeat_instruction">Repeat instruction</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="restart">Restart</string>
+    <string name="end_journey">End journey</string>
+
+    <string name="current_step">Current step</string>
+    <string name="next_station">Next station</string>
+    <string name="direction">Direction</string>
+    <string name="toward">Toward %s</string>
+    <string name="transfer_here">Exit here and change to line %s</string>
+    <string name="stations_remaining">%s stations remaining</string>
+    <string name="total_stations">Total stations</string>
+
+    <string name="journey_started">Journey started</string>
+    <string name="arrived">Arrived</string>
+    <string name="congratulate">Congratulations, you have arrived!</string>
+    <string name="no_route">No route found</string>
+    <string name="unreachable">These stations are not currently connected</string>
+    <string name="empty_search">No stations found</string>
+    <string name="same_origin_dest">Origin and destination cannot be the same</string>
+
+    <string name="line">Line</string>
+    <string name="stations_count">%s stations</string>
+    <string name="minutes">%s minutes</string>
+    <string name="route_details">Route details</string>
+    <string name="interchange">Interchange station</string>
+    <string name="recent_journeys">Recent journeys</string>
+
+    <string name="settings">Settings</string>
+    <string name="voice_announcements">Voice announcements</string>
+    <string name="notifications">Notifications</string>
+    <string name="auto_tracking">Automatic tracking</string>
+    <string name="help">Help</string>
+
+    <string name="permission_notification_rationale">To show journey notifications, please grant the notification permission</string>
+    <string name="skip">Skip</string>
+    <string name="ok">OK</string>
+</resources>
